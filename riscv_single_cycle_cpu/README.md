@@ -2,7 +2,7 @@
 
 ## EDA Playground Proje Paylaşım Bağlantısı (Share Link)
 
-[https://www.edaplayground.com/x/eZx_](https://www.edaplayground.com/x/w92A)
+https://www.edaplayground.com/x/w92A
 
 ## Dosya Yapısı
 

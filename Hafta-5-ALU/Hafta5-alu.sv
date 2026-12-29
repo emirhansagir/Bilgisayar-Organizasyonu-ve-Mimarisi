@@ -1,10 +1,10 @@
 module alu (
-    input  logic [3:0] A,        // 4-bit Giriş A
-    input  logic [3:0] B,        // 4-bit Giriş B
-    input  logic [1:0] ALU_Sel,  // İşlem Seçici (Opcode)
-    output logic [3:0] ALU_Out,  // 4-bit Sonuç Çıkışı
-    output logic       CarryOut, // Elde / Borç Bayrağı
-    output logic       Zero      // Sıfır Bayrağı
+    input  logic [3:0] A,        
+    input  logic [3:0] B,        
+    input  logic [1:0] ALU_Sel,  
+    output logic [3:0] ALU_Out, 
+    output logic       CarryOut,
+    output logic       Zero      
 );
 
     logic [4:0] result_ext;

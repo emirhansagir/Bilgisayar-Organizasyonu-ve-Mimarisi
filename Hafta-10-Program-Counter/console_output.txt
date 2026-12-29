@@ -1,0 +1,22 @@
+[2026-12-29 10:32:42 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module program_counter declared here: design.sv:16
+       :   -- module register_8bit declared here: design.sv:1
+VCD info: dumpfile dump.vcd opened for output.
+Zaman | rst en jump_en jump_addr | pc
+ 0 ns |  1   0     0         0     |  0
+15 ns |  0   1     0         0     |  1
+25 ns |  0   1     0         0     |  2
+35 ns |  0   1     0         0     |  3
+45 ns |  0   0     0         0     |  3
+55 ns |  0   0     0         0     |  3
+65 ns |  0   1     1        20     | 20
+75 ns |  0   1     0        20     | 21
+85 ns |  0   1     0        20     | 22
+testbench.sv:50: $finish called at 92000 (1ps)
+Finding VCD file...
+./dump.vcd
+[2026-12-29 10:32:42 UTC] Opening EPWave...
+Done
